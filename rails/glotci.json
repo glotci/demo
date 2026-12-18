@@ -1,0 +1,13 @@
+{
+  "sourceLocale": "en",
+  "targetLocales": ["de", "pl", "ja"],
+  "files": [{ "path": "config/locales/[locale].yml" }],
+  "provider": { "id": "anthropic" },
+  "instructions": {
+    "*": "Acme is a budgeting app for freelancers. Keys ending in _html contain HTML.",
+    "de": "Informal: use du.",
+    "pl": "Informal: use ty.",
+    "ja": "Polite but friendly (desu/masu)."
+  },
+  "glossary": { "Acme": "*", "invoice": { "de": "Rechnung", "pl": "faktura" } }
+}

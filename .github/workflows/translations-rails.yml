@@ -1,0 +1,20 @@
+name: Translations (Rails example)
+on:
+  push:
+    branches: [main]
+    paths: ["rails/config/locales/en.yml", "rails/glotci.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: glotci/glotci@v0
+        with:
+          working-directory: rails
+          branch: glotci/translations-rails
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
