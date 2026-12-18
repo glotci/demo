@@ -7,5 +7,6 @@
   "last_sync": "Last synced %s ago",
   "empty_state": "Nothing to show yet. Import a CSV or connect your bank.",
   "invoice_sent": "Invoice sent to {{email}}",
-  "export_done": "Exported {count, plural, one {# report} other {# reports}} to <b>{folder}</b>"
+  "export_done": "Exported {count, plural, one {# report} other {# reports}} to <b>{folder}</b>",
+  "trial_ends": "Your free trial ends in {days, plural, one {# day} other {# days}}. <b>Add a card</b> to keep your reports."
 }
