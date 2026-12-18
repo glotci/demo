@@ -4,7 +4,7 @@
   "files": [{ "path": "config/locales/[locale].yml" }],
   "provider": { "id": "anthropic" },
   "instructions": {
-    "*": "Acme is a budgeting app for freelancers. Keys ending in _html contain HTML.",
+    "*": "Acme is an invoicing app for freelancers. These strings come from a Ruby on Rails app.",
     "de": "Informal: use du.",
     "pl": "Informal: use ty.",
     "ja": "Polite but friendly (desu/masu)."

@@ -1,25 +1,21 @@
-# Messages for the Acme Rails app (example for glotci).
+# Rails-style locale file. glotci keeps the "en:" root key and writes "de:", "pl:", "ja:".
 en:
-  layouts:
-    nav:
-      dashboard: Dashboard
-      invoices: Invoices
-      sign_out: Sign out
-  dashboard:
-    greeting: "Welcome back, %{name}!"
+  activerecord:
+    errors:
+      messages:
+        blank: "can't be blank"
+        taken: "has already been taken"
+  invoices:
+    index:
+      title: "Invoices"
+      empty: "No invoices yet. Create your first one to get paid faster."
+    reminder:
+      subject: "Reminder: invoice %{number} is due on %{date}"
+      body: |
+        Hi %{name},
+
+        Invoice %{number} for %{amount} is due on %{date}.
+        You can pay it online in a few clicks.
     overdue:
       one: "%{count} invoice is overdue"
       other: "%{count} invoices are overdue"
-    upgrade_html: "Upgrade to <strong>Acme Pro</strong> to export reports."
-  invoices:
-    sent: "Invoice %{number} was sent to %{email}."
-    empty: |
-      You have no invoices yet.
-      Create one or import a CSV file.
-  activerecord:
-    errors:
-      models:
-        invoice:
-          attributes:
-            due_on:
-              before_issue: "can't be earlier than the issue date"

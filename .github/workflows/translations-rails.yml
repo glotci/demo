@@ -1,4 +1,4 @@
-name: Translations (Rails example)
+name: Translations (Rails YAML)
 on:
   push:
     branches: [main]
@@ -16,5 +16,5 @@ jobs:
       - uses: glotci/glotci@v0
         with:
           working-directory: rails
-          branch: glotci/translations-rails
+          branch: glotci/rails-translations
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
