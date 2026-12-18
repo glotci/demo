@@ -1,0 +1,17 @@
+name: Translations
+on:
+  push:
+    branches: [main]
+    paths: ["messages/en.json", "glotci.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: glotci/glotci@v0
+        with:
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
