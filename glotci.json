@@ -28,5 +28,8 @@
       "de": "Rechnung",
       "pl": "faktura"
     }
+  },
+  "review": {
+    "required": true
   }
 }

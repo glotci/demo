@@ -38,5 +38,36 @@
     "de": "afa00b7da811de2e",
     "ja": "86eefed30b699af3",
     "pl": "2d171a803f23cbc2"
+  },
+  "reviewed": {
+    "messages/[locale].json": {
+      "de": {
+        "cta_upgrade": "9cba64fef49e4d9a",
+        "empty_state": "81b3ad2b2a9f59dc",
+        "export_done": "6564358172a5a10d",
+        "greeting": "c0d440cb3161bd04",
+        "invoice_sent": "a3e83aa547ec245c",
+        "invoices_due": "97c8caa487a090ca",
+        "last_sync": "4d3ce06ab8c69ccc"
+      },
+      "ja": {
+        "cta_upgrade": "4e80caddb2f5b49b",
+        "empty_state": "a3d53586311a950e",
+        "export_done": "aa945bf2b213a596",
+        "greeting": "cb078144899fe82a",
+        "invoice_sent": "2ddb6adc70f3557e",
+        "invoices_due": "15cdec816af974fc",
+        "last_sync": "50110e8e27e99dfe"
+      },
+      "pl": {
+        "cta_upgrade": "52602a8bf30c9aa3",
+        "empty_state": "792ab10daa91f829",
+        "export_done": "488619f0047fa7f4",
+        "greeting": "18ee497cbfd9226b",
+        "invoice_sent": "2bf1d6c3c30de043",
+        "invoices_due": "3e1e119f17f1bcfb",
+        "last_sync": "318bc2d711a145f3"
+      }
+    }
   }
 }
