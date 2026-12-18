@@ -5,7 +5,8 @@
       "de": {
         "brand": "37036cd8f9746d33",
         "cta_upgrade": "1c132199fc17bcff",
-        "empty_state": "3eec3758c51b43f1",
+        "empty_state": "5e3ef6302eae76c8",
+        "export_done": "d5b36ed8419256d4",
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
@@ -14,7 +15,8 @@
       "ja": {
         "brand": "37036cd8f9746d33",
         "cta_upgrade": "1c132199fc17bcff",
-        "empty_state": "3eec3758c51b43f1",
+        "empty_state": "5e3ef6302eae76c8",
+        "export_done": "d5b36ed8419256d4",
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
@@ -23,12 +25,18 @@
       "pl": {
         "brand": "37036cd8f9746d33",
         "cta_upgrade": "1c132199fc17bcff",
-        "empty_state": "3eec3758c51b43f1",
+        "empty_state": "5e3ef6302eae76c8",
+        "export_done": "d5b36ed8419256d4",
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
         "last_sync": "0a61a8cdb2ac01f6"
       }
     }
+  },
+  "context": {
+    "de": "afa00b7da811de2e",
+    "ja": "86eefed30b699af3",
+    "pl": "2d171a803f23cbc2"
   }
 }
