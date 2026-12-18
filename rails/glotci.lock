@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "files": {
+    "config/locales/[locale].yml": {
+      "de": {
+        "activerecord.errors.models.invoice.attributes.due_on.before_issue": "120c4089fa42bbcb",
+        "dashboard.greeting": "8ba6769e442c2af2",
+        "dashboard.overdue.one": "f467f4217e773e88",
+        "dashboard.overdue.other": "ba1c219b22455daa",
+        "dashboard.upgrade_html": "42a87157543c4f2f",
+        "invoices.empty": "feeba65011dc2a92",
+        "invoices.sent": "225f3f28c001d4dc",
+        "layouts.nav.dashboard": "67b696468610b879",
+        "layouts.nav.invoices": "b80355750958f901",
+        "layouts.nav.sign_out": "48f0d3d397d49f13"
+      },
+      "ja": {
+        "activerecord.errors.models.invoice.attributes.due_on.before_issue": "120c4089fa42bbcb",
+        "dashboard.greeting": "8ba6769e442c2af2",
+        "dashboard.overdue.one": "f467f4217e773e88",
+        "dashboard.overdue.other": "ba1c219b22455daa",
+        "dashboard.upgrade_html": "42a87157543c4f2f",
+        "invoices.empty": "feeba65011dc2a92",
+        "invoices.sent": "225f3f28c001d4dc",
+        "layouts.nav.dashboard": "67b696468610b879",
+        "layouts.nav.invoices": "b80355750958f901",
+        "layouts.nav.sign_out": "48f0d3d397d49f13"
+      },
+      "pl": {
+        "activerecord.errors.models.invoice.attributes.due_on.before_issue": "120c4089fa42bbcb",
+        "dashboard.greeting": "8ba6769e442c2af2",
+        "dashboard.overdue.one": "f467f4217e773e88",
+        "dashboard.overdue.other": "ba1c219b22455daa",
+        "dashboard.upgrade_html": "42a87157543c4f2f",
+        "invoices.empty": "feeba65011dc2a92",
+        "invoices.sent": "225f3f28c001d4dc",
+        "layouts.nav.dashboard": "67b696468610b879",
+        "layouts.nav.invoices": "b80355750958f901",
+        "layouts.nav.sign_out": "48f0d3d397d49f13"
+      }
+    }
+  },
+  "context": {
+    "de": "7a68693358bbb7c5",
+    "ja": "af6a5e5466d1311d",
+    "pl": "335b59c3f9ca20e1"
+  }
+}

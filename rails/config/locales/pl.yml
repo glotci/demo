@@ -1,0 +1,24 @@
+pl:
+  layouts:
+    nav:
+      dashboard: Pulpit
+      invoices: Faktury
+      sign_out: Wyloguj się
+  dashboard:
+    greeting: Witaj ponownie, %{name}!
+    overdue:
+      one: "%{count} faktura jest przeterminowana"
+      other: "Przeterminowane faktury: %{count}"
+    upgrade_html: Przejdź na <strong>Acme Pro</strong>, aby eksportować raporty.
+  invoices:
+    sent: Faktura %{number} została wysłana na adres %{email}.
+    empty: |
+      Nie masz jeszcze żadnych faktur.
+      Utwórz fakturę lub zaimportuj plik CSV.
+  activerecord:
+    errors:
+      models:
+        invoice:
+          attributes:
+            due_on:
+              before_issue: nie może być wcześniejsza niż data wystawienia

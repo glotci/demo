@@ -1,0 +1,24 @@
+ja:
+  layouts:
+    nav:
+      dashboard: ダッシュボード
+      invoices: 請求書
+      sign_out: ログアウト
+  dashboard:
+    greeting: おかえりなさい、%{name}さん！
+    overdue:
+      one: "%{count}件の請求書が期限切れです"
+      other: "%{count}件の請求書が期限切れです"
+    upgrade_html: レポートをエクスポートするには<strong>Acme Pro</strong>にアップグレードしてください。
+  invoices:
+    sent: 請求書%{number}を%{email}に送信しました。
+    empty: |
+      まだ請求書がありません。
+      新しく作成するか、CSVファイルをインポートしてください。
+  activerecord:
+    errors:
+      models:
+        invoice:
+          attributes:
+            due_on:
+              before_issue: は発行日より前の日付にできません

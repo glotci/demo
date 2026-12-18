@@ -1,0 +1,24 @@
+de:
+  layouts:
+    nav:
+      dashboard: Dashboard
+      invoices: Rechnungen
+      sign_out: Abmelden
+  dashboard:
+    greeting: Willkommen zurück, %{name}!
+    overdue:
+      one: "%{count} Rechnung ist überfällig"
+      other: "%{count} Rechnungen sind überfällig"
+    upgrade_html: Upgrade auf <strong>Acme Pro</strong>, um Berichte zu exportieren.
+  invoices:
+    sent: Rechnung %{number} wurde an %{email} gesendet.
+    empty: |
+      Du hast noch keine Rechnungen.
+      Erstelle eine oder importiere eine CSV-Datei.
+  activerecord:
+    errors:
+      models:
+        invoice:
+          attributes:
+            due_on:
+              before_issue: darf nicht vor dem Rechnungsdatum liegen
