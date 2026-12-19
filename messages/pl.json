@@ -7,5 +7,6 @@
   "last_sync": "Ostatnia synchronizacja: %s temu",
   "empty_state": "Nic tu jeszcze nie ma. Zaimportuj plik CSV lub połącz swój bank.",
   "invoice_sent": "Faktura wysłana na adres {{email}}",
-  "export_done": "Wyeksportowano {count, plural, one {# raport} few {# raporty} many {# raportów} other {# raportu}} do <b>{folder}</b>"
+  "export_done": "Wyeksportowano {count, plural, one {# raport} few {# raporty} many {# raportów} other {# raportu}} do <b>{folder}</b>",
+  "trial_ends": "Twój bezpłatny okres próbny kończy się za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}. <b>Dodaj kartę</b>, aby zachować swoje raporty."
 }

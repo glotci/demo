@@ -7,5 +7,6 @@
   "last_sync": "最終同期：%s前",
   "empty_state": "まだ表示する項目がありません。CSVをインポートするか、銀行口座を連携してください。",
   "invoice_sent": "{{email}} に請求書を送信しました",
-  "export_done": "{count, plural, other {#件のレポート}}を<b>{folder}</b>にエクスポートしました"
+  "export_done": "{count, plural, other {#件のレポート}}を<b>{folder}</b>にエクスポートしました",
+  "trial_ends": "無料トライアルはあと{days, plural, other {#日}}で終了します。レポートを引き続きご利用いただくには、<b>カードを追加</b>してください。"
 }
