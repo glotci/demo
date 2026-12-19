@@ -1,0 +1,20 @@
+ja:
+  activerecord:
+    errors:
+      messages:
+        blank: を入力してください
+        taken: はすでに使用されています
+  invoices:
+    index:
+      title: 請求書
+      empty: 請求書はまだありません。最初の請求書を作成して、より早く支払いを受け取りましょう。
+    reminder:
+      subject: リマインダー：請求書 %{number} の支払期日は %{date} です
+      body: |
+        %{name} 様
+
+        請求書 %{number}（%{amount}）の支払期日は %{date} です。
+        数クリックでオンラインでお支払いいただけます。
+    overdue:
+      one: "%{count} 件の請求書が期限切れです"
+      other: "%{count} 件の請求書が期限切れです"

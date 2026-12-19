@@ -1,0 +1,20 @@
+pl:
+  activerecord:
+    errors:
+      messages:
+        blank: nie może być puste
+        taken: jest już zajęte
+  invoices:
+    index:
+      title: Faktury
+      empty: Nie masz jeszcze faktur. Utwórz pierwszą, aby szybciej otrzymać płatność.
+    reminder:
+      subject: "Przypomnienie: termin płatności faktury %{number} mija %{date}"
+      body: |
+        Cześć %{name},
+
+        termin płatności faktury %{number} na kwotę %{amount} mija %{date}.
+        Możesz ją opłacić online w kilku kliknięciach.
+    overdue:
+      one: "%{count} faktura jest przeterminowana"
+      other: "Przeterminowane faktury: %{count}"
