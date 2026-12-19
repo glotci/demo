@@ -1,0 +1,20 @@
+de:
+  activerecord:
+    errors:
+      messages:
+        blank: darf nicht leer sein
+        taken: ist bereits vergeben
+  invoices:
+    index:
+      title: Rechnungen
+      empty: Noch keine Rechnungen. Erstelle deine erste, um schneller bezahlt zu werden.
+    reminder:
+      subject: "Erinnerung: Rechnung %{number} ist am %{date} fällig"
+      body: |
+        Hallo %{name},
+
+        Rechnung %{number} über %{amount} ist am %{date} fällig.
+        Du kannst sie mit wenigen Klicks online bezahlen.
+    overdue:
+      one: "%{count} Rechnung ist überfällig"
+      other: "%{count} Rechnungen sind überfällig"

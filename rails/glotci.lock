@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "config/locales/[locale].yml": {
+      "de": {
+        "activerecord.errors.messages.blank": "5d323a6c51567560",
+        "activerecord.errors.messages.taken": "661de7b702945273",
+        "invoices.index.empty": "2b8478d242b7fd8c",
+        "invoices.index.title": "b80355750958f901",
+        "invoices.overdue.one": "f467f4217e773e88",
+        "invoices.overdue.other": "ba1c219b22455daa",
+        "invoices.reminder.body": "602d0b0f21732544",
+        "invoices.reminder.subject": "16b716d169480acd"
+      },
+      "ja": {
+        "activerecord.errors.messages.blank": "5d323a6c51567560",
+        "activerecord.errors.messages.taken": "661de7b702945273",
+        "invoices.index.empty": "2b8478d242b7fd8c",
+        "invoices.index.title": "b80355750958f901",
+        "invoices.overdue.one": "f467f4217e773e88",
+        "invoices.overdue.other": "ba1c219b22455daa",
+        "invoices.reminder.body": "602d0b0f21732544",
+        "invoices.reminder.subject": "16b716d169480acd"
+      },
+      "pl": {
+        "activerecord.errors.messages.blank": "5d323a6c51567560",
+        "activerecord.errors.messages.taken": "661de7b702945273",
+        "invoices.index.empty": "2b8478d242b7fd8c",
+        "invoices.index.title": "b80355750958f901",
+        "invoices.overdue.one": "f467f4217e773e88",
+        "invoices.overdue.other": "ba1c219b22455daa",
+        "invoices.reminder.body": "602d0b0f21732544",
+        "invoices.reminder.subject": "16b716d169480acd"
+      }
+    }
+  },
+  "context": {
+    "de": "dfae6917bc3e5cc6",
+    "ja": "40b27f18d5ce1ed4",
+    "pl": "d4b8303857da7592"
+  }
+}
