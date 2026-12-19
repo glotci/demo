@@ -7,5 +7,6 @@
   "last_sync": "Zuletzt vor %s synchronisiert",
   "empty_state": "Noch nichts zu sehen. Importiere eine CSV-Datei oder verbinde deine Bank.",
   "invoice_sent": "Rechnung an {{email}} gesendet",
-  "export_done": "{count, plural, one {# Bericht} other {# Berichte}} nach <b>{folder}</b> exportiert"
+  "export_done": "{count, plural, one {# Bericht} other {# Berichte}} nach <b>{folder}</b> exportiert",
+  "trial_ends": "Deine kostenlose Testphase endet in {days, plural, one {# Tag} other {# Tagen}}. <b>Füge eine Karte hinzu</b>, um deine Berichte zu behalten."
 }

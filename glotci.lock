@@ -10,7 +10,8 @@
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
-        "last_sync": "0a61a8cdb2ac01f6"
+        "last_sync": "0a61a8cdb2ac01f6",
+        "trial_ends": "3c8d178d0c90924d"
       },
       "ja": {
         "brand": "37036cd8f9746d33",
@@ -20,7 +21,8 @@
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
-        "last_sync": "0a61a8cdb2ac01f6"
+        "last_sync": "0a61a8cdb2ac01f6",
+        "trial_ends": "3c8d178d0c90924d"
       },
       "pl": {
         "brand": "37036cd8f9746d33",
@@ -30,7 +32,8 @@
         "greeting": "1e8d8ca70d3664a8",
         "invoice_sent": "7e758905f22c4ba6",
         "invoices_due": "f8846953fe1cbc52",
-        "last_sync": "0a61a8cdb2ac01f6"
+        "last_sync": "0a61a8cdb2ac01f6",
+        "trial_ends": "3c8d178d0c90924d"
       }
     }
   },
